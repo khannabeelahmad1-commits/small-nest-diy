@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('blog')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+---
+<Base title="Blog — Small Nest DIY" description="Renter-friendly DIY ideas for small apartments: no drilling, no damage, budget friendly.">
+  <main class="wrap">
+    <h2 class="sec">The Small Nest DIY blog</h2>
+    <p class="secsub">Easy projects for small rented homes. No damage, no lost deposit.</p>
+    <div class="grid three">
+      {posts.map((p) => (
+        <div class="card">
+          {p.data.image && <a href={`/blog/${p.id}/`}><img src={p.data.image} alt={p.data.title} loading="lazy" /></a>}
+          <div class="pad">
+            <span class="kicker">{p.data.category}</span>
+            <h3><a href={`/blog/${p.id}/`}>{p.data.title}</a></h3>
+            <p>{p.data.description}</p>
+            <p class="meta">{p.data.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </main>
+</Base>

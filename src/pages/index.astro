@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('blog')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+---
+<Base>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="kicker">Renter-friendly small apartment DIY</p>
+        <h1>{site.heroHeading}</h1>
+        <p>{site.heroSubtext}</p>
+        <p><a class="btn" href="/blog/">Read the blog</a> <a class="btn alt" href={site.pinterest} target="_blank" rel="noopener">Follow on Pinterest</a></p>
+      </div>
+      <img src={site.heroImage} alt="Small rented bedroom with a painted arch, no damage" />
+    </section>
+
+    <h2 class="sec">Latest posts</h2>
+    <p class="secsub">Fresh, easy ideas you can finish this weekend.</p>
+    <div class="grid three">
+      {posts.map((p) => (
+        <div class="card">
+          {p.data.image && <a href={`/blog/${p.id}/`}><img src={p.data.image} alt={p.data.title} loading="lazy" /></a>}
+          <div class="pad">
+            <span class="kicker">{p.data.category}</span>
+            <h3><a href={`/blog/${p.id}/`}>{p.data.title}</a></h3>
+            <p>{p.data.description}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <h2 class="sec">Browse by room &amp; budget</h2>
+    <p class="secsub">Pick a corner of your home and start small.</p>
+    <div class="grid three">
+      {site.categories.map((c) => (
+        <div class="card">
+          <img src={c.image} alt={c.name} loading="lazy" />
+          <div class="pad">
+            <h3>{c.name}</h3>
+            <p>{c.blurb}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <section class="about">
+      <h2>{site.aboutHeading}</h2>
+      <p>{site.aboutText}</p>
+      <p><a class="btn" href={site.pinterest} target="_blank" rel="noopener">See daily ideas on Pinterest</a></p>
+    </section>
+  </main>
+</Base>

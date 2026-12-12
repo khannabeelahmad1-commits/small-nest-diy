@@ -1,0 +1,50 @@
+backend:
+  name: github
+  repo: khannabeelahmad1-commits/small-nest-diy
+  branch: main
+  # NOTE: repo not created yet. Create it, push this site, then /admin login
+  # works with a GitHub personal access token (Sveltia CMS), same as the SEO site.
+
+media_folder: public/images
+public_folder: /images
+
+collections:
+  - name: blog
+    label: Blog Posts
+    folder: src/content/blog
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Description, name: description, widget: text, hint: "One or two sentences shown in Google and on the blog list." }
+      - { label: Date, name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: Category, name: category, widget: select, options: ["Renter-Friendly Upgrades", "Small Kitchen", "Small Bedroom", "Budget DIY Under $50", "Smart Home Basics", "Storage Ideas"] }
+      - { label: Image, name: image, widget: image, required: false }
+      - { label: Tags, name: tags, widget: list, default: [] }
+      - { label: Body, name: body, widget: markdown }
+
+  - name: settings
+    label: Site Settings
+    files:
+      - label: Homepage & Site
+        name: site
+        file: src/data/site.json
+        fields:
+          - { label: Site name, name: name, widget: string }
+          - { label: Tagline, name: tagline, widget: string }
+          - { label: SEO title, name: seoTitle, widget: string }
+          - { label: SEO description, name: seoDescription, widget: text }
+          - { label: Pinterest URL, name: pinterest, widget: string }
+          - { label: Hero heading, name: heroHeading, widget: string }
+          - { label: Hero subtext, name: heroSubtext, widget: text }
+          - { label: Hero image, name: heroImage, widget: image }
+          - { label: About heading, name: aboutHeading, widget: string }
+          - { label: About text, name: aboutText, widget: text }
+          - label: Categories
+            name: categories
+            widget: list
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Blurb, name: blurb, widget: text }
+              - { label: Image, name: image, widget: image }
+          - { label: Footer text, name: footerText, widget: string }

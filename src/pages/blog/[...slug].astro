@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import site from '../../data/site.json';
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  return posts.map((p) => ({ params: { slug: p.id }, props: { post: p } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const pinUrl = `https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(url)}&description=${encodeURIComponent(post.data.title)}`;
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: post.data.title,
+  description: post.data.description,
+  datePublished: post.data.date.toISOString(),
+  image: post.data.image ? new URL(post.data.image, Astro.site).href : undefined,
+  author: { '@type': 'Organization', name: 'Small Nest DIY', url: site.pinterest },
+  publisher: { '@type': 'Organization', name: 'Small Nest DIY' },
+  mainEntityOfPage: url,
+};
+---
+<Base title={`${post.data.title} — Small Nest DIY`} description={post.data.description} image={post.data.image} type="article">
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(schema)} />
+  <article class="post">
+    <span class="kicker">{post.data.category}</span>
+    <h1>{post.data.title}</h1>
+    <p class="meta">{post.data.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })} · Small Nest DIY</p>
+    {post.data.image && <img class="heroimg" src={post.data.image} alt={post.data.title} />}
+    <a class="savebtn" href={pinUrl} target="_blank" rel="noopener">Save to Pinterest</a>
+    <Content />
+    <hr />
+    <p>Liked this idea? Follow <a href={site.pinterest} target="_blank" rel="noopener">@smallnestdiy on Pinterest</a> for a new renter-friendly idea every day.</p>
+    <p><a href="/blog/">← Back to all posts</a></p>
+  </article>
+</Base>
