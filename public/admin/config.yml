@@ -21,6 +21,14 @@ collections:
       - { label: Category, name: category, widget: select, options: ["Renter-Friendly Upgrades", "Small Kitchen", "Small Bedroom", "Budget DIY Under $50", "Smart Home Basics", "Storage Ideas"] }
       - { label: Image, name: image, widget: image, required: false }
       - { label: Tags, name: tags, widget: list, default: [] }
+      - label: Shop the look (Amazon searches)
+        name: shop
+        widget: list
+        hint: "Each item becomes an Amazon search link with the affiliate tag from Site Settings."
+        fields:
+          - { label: Label, name: label, widget: string }
+          - { label: Amazon search words, name: search, widget: string }
+          - { label: Note, name: note, widget: string, required: false }
       - { label: Body, name: body, widget: markdown }
 
   - name: settings
@@ -35,6 +43,7 @@ collections:
           - { label: SEO title, name: seoTitle, widget: string }
           - { label: SEO description, name: seoDescription, widget: text }
           - { label: Pinterest URL, name: pinterest, widget: string }
+          - { label: "Amazon affiliate tag", name: affiliateTag, widget: string, hint: "Real Store ID smallnestdiy-20; changing this updates every affiliate link." }
           - { label: Hero heading, name: heroHeading, widget: string }
           - { label: Hero subtext, name: heroSubtext, widget: text }
           - { label: Hero image, name: heroImage, widget: image }

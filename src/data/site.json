@@ -1,1 +1,78 @@
-{"aboutHeading":"Hi, welcome to Small Nest DIY","aboutText":"We share simple, budget-friendly ideas for people who rent small apartments. Every idea here is renter-safe: no drilling into walls, no permanent changes, and easy to undo. Start with one small project this weekend.","categories":[{"blurb":"Peel-and-stick, hooks and no-drill fixes that change a room fast.","image":"/images/command-hooks.webp","name":"Renter-Friendly Upgrades"},{"blurb":"Backsplashes, storage and small upgrades for tiny kitchens.","image":"/images/backsplash.webp","name":"Small Kitchen"},{"blurb":"Cozy, calm bedroom ideas for small rented rooms.","image":"/images/painted-arch.webp","name":"Small Bedroom"},{"blurb":"Weekend projects that look expensive but cost very little.","image":"/images/fan-wallpaper-tv.webp","name":"Budget DIY Under $50"},{"blurb":"Smart bulbs and simple tech renters can take when they move.","image":"/images/lighting.webp","name":"Smart Home Basics"},{"blurb":"Under-bed, over-door and vertical storage for small homes.","image":"/images/under-bed.webp","name":"Storage Ideas"}],"footerText":"Small home, easy DIY, no damage.","heroHeading":"Make your small rented home feel like yours","heroImage":"/images/painted-arch.webp","heroSubtext":"Easy DIY ideas that cost little, need no drilling, and come off clean when you move out. No damage, no lost deposit.","name":"Small Nest DIY","pinterest":"https://www.pinterest.com/smallnestdiy/","seoDescription":"Easy, budget DIY ideas for small rented homes. No drilling, no damage, no lost deposit. Small kitchen, bedroom, storage and smart home basics.","seoTitle":"Small Nest DIY — Renter-Friendly Small Apartment Ideas","tagline":"Small home, easy DIY, no damage."}
+{
+  "aboutHeading": "Hi, welcome to Small Nest DIY",
+  "aboutText": "We share simple, budget-friendly ideas for people who rent small apartments. Every idea here is renter-safe: no drilling into walls, no permanent changes, and easy to undo. Start with one small project this weekend.",
+  "categories": [
+    {
+      "blurb": "Peel-and-stick, hooks and no-drill fixes that change a room fast.",
+      "image": "https://raw.githubusercontent.com/khannabeelahmad1-commits/small-nest-diy/main/public/images/command-hooks.webp",
+      "name": "Renter-Friendly Upgrades"
+    },
+    {
+      "blurb": "Backsplashes, storage and small upgrades for tiny kitchens.",
+      "image": "https://raw.githubusercontent.com/khannabeelahmad1-commits/small-nest-diy/main/public/images/backsplash.webp",
+      "name": "Small Kitchen"
+    },
+    {
+      "blurb": "Cozy, calm bedroom ideas for small rented rooms.",
+      "image": "https://raw.githubusercontent.com/khannabeelahmad1-commits/small-nest-diy/main/public/images/painted-arch.webp",
+      "name": "Small Bedroom"
+    },
+    {
+      "blurb": "Weekend projects that look expensive but cost very little.",
+      "image": "https://raw.githubusercontent.com/khannabeelahmad1-commits/small-nest-diy/main/public/images/fan-wallpaper-tv.webp",
+      "name": "Budget DIY Under $50"
+    },
+    {
+      "blurb": "Smart bulbs and simple tech renters can take when they move.",
+      "image": "https://raw.githubusercontent.com/khannabeelahmad1-commits/small-nest-diy/main/public/images/lighting.webp",
+      "name": "Smart Home Basics"
+    },
+    {
+      "blurb": "Under-bed, over-door and vertical storage for small homes.",
+      "image": "https://raw.githubusercontent.com/khannabeelahmad1-commits/small-nest-diy/main/public/images/under-bed.webp",
+      "name": "Storage Ideas"
+    }
+  ],
+  "footerText": "Small home, easy DIY, no damage.",
+  "heroHeading": "Make your small rented home feel like yours",
+  "heroImage": "https://raw.githubusercontent.com/khannabeelahmad1-commits/small-nest-diy/main/public/images/painted-arch.webp",
+  "heroSubtext": "Easy DIY ideas that cost little, need no drilling, and come off clean when you move out. No damage, no lost deposit.",
+  "name": "Small Nest DIY",
+  "pinterest": "https://www.pinterest.com/smallnestdiy/",
+  "seoDescription": "Easy, budget DIY ideas for small rented homes. No drilling, no damage, no lost deposit. Small kitchen, bedroom, storage and smart home basics.",
+  "seoTitle": "Small Nest DIY — Renter-Friendly Small Apartment Ideas",
+  "tagline": "Small home, easy DIY, no damage.",
+  "affiliateTag": "smallnestdiy-20",
+  "shopFavourites": [
+    {
+      "label": "Command hooks & strips",
+      "search": "command hooks strips renter friendly",
+      "blurb": "Hang keys, towels and frames with no holes."
+    },
+    {
+      "label": "Peel-and-stick wallpaper",
+      "search": "peel and stick wallpaper removable renter friendly",
+      "blurb": "One accent wall that peels off when you move."
+    },
+    {
+      "label": "Arch wall decals",
+      "search": "arch wall decal removable peel and stick",
+      "blurb": "The painted-arch look with zero paint."
+    },
+    {
+      "label": "LED strip lights",
+      "search": "led strip lights warm white remote",
+      "blurb": "Cozy light with no wiring and no drilling."
+    },
+    {
+      "label": "Tension curtain rods",
+      "search": "tension curtain rod no drill",
+      "blurb": "Curtains up in minutes, no screws."
+    },
+    {
+      "label": "Under-bed storage boxes",
+      "search": "under bed storage boxes with lids",
+      "blurb": "Hidden storage for small bedrooms."
+    }
+  ]
+}
